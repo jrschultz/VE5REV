@@ -23,6 +23,8 @@ This post is a list of build component numbers for quick reference.
 
 + Size: 0.827" (21mm)  OD. Core: 5943000601  [$2.09 in 2025]
 
++ Size: 1.020" (25.91mm) OD. Core: 2643102402 [$6.02 in 2026]
+
 + Size: 1.4" (35.55mm) OD. Core: 5943002701  [$4.85 in 2025]
 
 + Size: 1.540" Dia (39.12mm) OD. Core: 2643251002 [$17.29 in 2025]
@@ -52,6 +54,8 @@ This post is a list of build component numbers for quick reference.
 ### 150pF
 
 + CC45SL3FD151JYNNA 150 pF ±5% 3000V (3kV) Ceramic Capacitor SL Radial, Disc [$.71 in 2025]
+
++ CK45-B3FD151KYGNA 150 pF 150 pF ±10% 3000V (3kV) Ceramic Capacitor B Radial, Disc [$.62 in 2026]
 
 -----
 
