@@ -83,4 +83,34 @@ No doubt on these resonant frequencies that this double stacked build will be hi
 
 ![FD](/assets/FattyDeluxe/FattyDeluxe-06.webp)
 
+-----
+
+## ⚠️ UPDATE - A!
+
+Since the original post I made the following two changes:
+
+### 49:1 Ratio
+
+I dropped down to a 49:1 instead of a 64:1 ratio. These are the results. It defintely helped with the higher bands but not enough for a practical difference. 
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-14.webp)
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-15.webp)
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-16.webp)
+ 
+### Compensation Coil
+
+After the 49:1 change I also added an inductor (10 turns coiled the radiator around a piece of pex pipe) at about 6' from the feed point. Again, it helped quite a bit, but the harmonics are still too high. 10m is still way out and even 40m started to shift ➡️
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-17.webp)
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-18.webp)
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-19.webp)
+
+### Next Steps:
+
+🔷 I will change the transformer to a 36:1 and lengthen the radiator. I think it's too short. I will tune for 20m and then see how it goes. This design might benefit from a capacitor in the center of the radiator as per Steve N4LQ's [build here](https://youtu.be/p5rbVG3dpX4).
+
 73 de VE5REV
