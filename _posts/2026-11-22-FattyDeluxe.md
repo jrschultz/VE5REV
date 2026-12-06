@@ -85,7 +85,7 @@ No doubt on these resonant frequencies that this double stacked build will be hi
 
 -----
 
-## ⚠️ UPDATE - A!
+## ⚠️ 49:1 UPDATE!
 
 Since the original post I made the following two changes:
 
@@ -109,8 +109,48 @@ After the 49:1 change I also added an inductor (10 turns coiled the radiator aro
 
 ![FD](/assets/FattyDeluxe/FattyDeluxe-19.webp)
 
-### Next Steps:
+-----
 
-🔷 I will change the transformer to a 36:1 and lengthen the radiator. I think it's too short. I will tune for 20m and then see how it goes. This design might benefit from a capacitor in the center of the radiator as per Steve N4LQ's [build here](https://youtu.be/p5rbVG3dpX4).
+## ⚠️ THE FINAL UPDATE!
+
+## 36:1 Ratio
+
+For the final test of this build I dropped down to a 36:1 from the 49:1. The Nano VNA scans showed another improvement. I also cranked a few more turns onto the compensation coil, settling at 22 turns up from 10. That made a big difference too.
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-26.webp)
+
+### 36:1 HF Scan:
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-20.webp)
+
+### 36:1 - 80M
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-21.webp)
+
+### 36:1 - 40M
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-22.webp)
+
+### 36:1 - 20M
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-23.webp)
+
+### 36:1 - 15M
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-24.webp)
+
+### 36:1 - 10M
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-25.webp)
+
+## 🧐 Final Verdict!
+
+🔷 I don't consider any of these readings to be super great. With the 36:1 iteration, we finally got harmonics. Are the harmonics usable? A tentative 'Yes.' 40m and 20m aren't that great and 15m is really bad. An internal rig tuner could pretty much clean them all up. But I don't have an internal rig tuner so I like to have the harmonics dialed in a bit tighter. AND, if I need to use a tuner, I'd rather just use a Random Wire Antenna instead.
+
+🔷 The 49:1 iteration was probably the most balanced between the 64:1 and the 36:1 versions. And maybe if I would have added some more turns to the compensation coil it would have brought the harmonics in like it did in the 36:1 build. 
+
+🔷 Would this work as a decent QTH or Field Day antenna? Yep. I think it would most likely be a pretty darn efficient beast.
+
+![FD](/assets/FattyDeluxe/FattyDeluxe-27.webp)
 
 73 de VE5REV
