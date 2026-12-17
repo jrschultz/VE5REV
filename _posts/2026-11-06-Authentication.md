@@ -2,7 +2,7 @@
 title: Authentication
 date: 2026-11-06 06:00:00 -0600
 categories: [ham radio,authentication]
-tags: [OPSEC,ham radio]
+tags: [OPSEC,hamradio]
 ---
 
 ![KTC1400D](/assets/KTC1400D/KTC1400D-00.webp)
@@ -167,6 +167,3 @@ You can dump the table into a text file for printing/sharing securely:
 
 
 73 de VE5REV
-
-
-

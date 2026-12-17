@@ -2,7 +2,7 @@
 title: The Performakov
 date: 2026-08-07 06:00:00 -0600
 categories: [hamradio,antennas]
-tags: [Antennas,Ununs]
+tags: [Antennas,UnUns]
 ---
 
 ![Performakov](/assets/Performakov/performakov.webp)
@@ -50,6 +50,3 @@ All in all, this is a really useful antenna. It's simple to build and quick to d
 ![Performakov](/assets/Performakov/performakov-07.webp)
 
 73 de VE5REV
-
-
-
